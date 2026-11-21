@@ -1,0 +1,9 @@
+{
+  "broker_host": "127.0.0.1",
+  "broker_port": 1883,
+  "mqtt_topic": "lab/esp32/telemetry",
+  "ethernet_adapter": "",
+  "thingsboard_host": "mqtt.thingsboard.cloud",
+  "thingsboard_port": 8883,
+  "thingsboard_topic": "v1/devices/me/telemetry"
+}

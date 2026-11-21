@@ -1,0 +1,42 @@
+# Virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Private configurations (only the public example JSON is tracked)
+configuracion_lab.json
+mosquitto_lab.local.conf
+.env
+.env.*
+!.env.example
+*.secret
+*.secrets
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Evidence and operational logs stay on the student's own computer
+registros/
+evidencias/
+capturas/
+resultados/
+*.pcap
+*.pcapng
+*.jsonl
+*.log
+
+# Archives, generated exports and editor state
+*.zip
+*.bak
+*.tmp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
