@@ -1,0 +1,16 @@
+ARCHIVOS DE ESTA CONTRIBUCION
+================================
+La carpeta ataque_jessica_mqtt es una aportacion independiente.
+No sustituye scripts ni archivos ya presentes en la raiz del repositorio.
+
+jessica_inyeccion.py : copia identica del archivo recibido de Jessica.
+README.md             : explicacion y alcance verificables del aporte.
+requirements.txt      : dependencia Python necesaria.
+.gitignore            : impide incorporar por descuido evidencias locales,
+                        credenciales y entornos virtuales.
+
+ATENCION: El ataque.py de las capturas no venia en el ZIP recibido.
+No se ha inventado ni renombrado ese archivo.
+
+Para GitHub: descomprime el ZIP y sube la carpeta ataque_jessica_mqtt
+completa a la raiz, en una RAMA NUEVA; despues abre un pull request.
