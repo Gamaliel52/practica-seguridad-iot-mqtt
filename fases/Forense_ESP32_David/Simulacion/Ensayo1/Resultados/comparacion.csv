@@ -1,0 +1,5 @@
+﻿"Campo","Original","Sospechoso","Resultado"
+"temperature_c","4.5","45","DIFERENTE"
+"humidity_pct","65.56","10","DIFERENTE"
+"sequence","4","9001","DIFERENTE"
+"boot_id","22149887","JESSI-LAB","DIFERENTE"

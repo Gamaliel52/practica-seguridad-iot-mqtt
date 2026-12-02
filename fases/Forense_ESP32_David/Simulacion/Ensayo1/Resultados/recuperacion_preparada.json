@@ -1,0 +1,12 @@
+﻿{
+    "device_id":  "ESP32-VIRTUAL-01",
+    "temperature_c":  4.5,
+    "humidity_pct":  65.56,
+    "status":  "RECOVERY_PROPOSED",
+    "recovery_cid":  "SIMULACION_SIN_CID_REAL",
+    "recovery_original_sequence":  4,
+    "recovery_original_boot_id":  "22149887",
+    "recovery_time_utc":  "2026-11-06T00:58:56.3009631Z",
+    "recovery_mode":  "Simulacion",
+    "observacion":  "Valores historicos recuperados; no representan necesariamente el estado actual."
+}

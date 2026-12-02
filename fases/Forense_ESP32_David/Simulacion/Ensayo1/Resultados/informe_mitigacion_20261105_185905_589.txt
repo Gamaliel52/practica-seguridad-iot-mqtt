@@ -1,0 +1,58 @@
+﻿=========================================
+INFORME DE MITIGACION MQTT
+=========================================
+
+Responsable: David
+Fecha: 2026-11-05 18:59:05
+
+Modo: Simulacion
+Caso: Ensayo1
+
+Broker: 192.168.50.10
+Puerto: 1883
+
+OBJETIVO:
+
+Evaluar si un cliente sin credenciales
+puede conectarse al broker MQTT del
+laboratorio IoT.
+
+CONTROLES RECOMENDADOS:
+
+1. Deshabilitar el acceso anonimo.
+2. Configurar usuarios y contrasenas.
+3. Implementar permisos ACL por topic.
+4. Restringir conexiones mediante firewall.
+5. Validar la identidad del dispositivo.
+6. Registrar intentos de acceso sospechosos.
+
+RESULTADOS:
+
+
+Cliente         TipoPrueba        Resultado Detalle                                   
+-------         ----------        --------- -------                                   
+ESP32_OFICIAL   POLITICA_SIMULADA PERMITIDO Decision teorica; no se consulto Mosquitto
+JESSICA_ANONIMA POLITICA_SIMULADA RECHAZADO Decision teorica; no se consulto Mosquitto
+
+
+
+
+OBSERVACIONES:
+
+En simulacion se evalua una politica
+teorica de acceso.
+
+En modo real se comprueba MQTT CONNECT
+sin credenciales, pero no se publica
+telemetria ni se verifican las ACL.
+
+Una conexion rechazada por firewall o
+un error de red no demuestra por si solo
+que Mosquitto tenga autenticacion activa.
+
+La mitigacion real debera ser aplicada
+por el administrador del broker.
+
+=========================================
+FIN DEL INFORME
+=========================================

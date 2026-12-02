@@ -1,0 +1,46 @@
+﻿============================================
+INFORME FORENSE - DAVID
+============================================
+
+Fecha del analisis: 2026-11-05 18:58:47
+Modo: Simulacion
+Caso: Ensayo1
+
+DISPOSITIVO:
+ESP32-VIRTUAL-01
+
+INTEGRIDAD:
+Los archivos coinciden con sus hashes
+registrados en el manifiesto.
+
+DATOS ORIGINALES:
+Temperatura: 4.5
+Humedad: 65.56
+Secuencia: 4
+Boot ID: 22149887
+
+DATOS SOSPECHOSOS:
+Temperatura: 45
+Humedad: 10
+Secuencia: 9001
+Boot ID: JESSI-LAB
+
+DIAGNOSTICO:
+Lectura identificada con los marcadores del ataque MQTT de laboratorio.
+
+LIMITACIONES:
+Las lecturas corresponden a instantes distintos.
+
+Las diferencias de temperatura y humedad
+no demuestran por si solas una manipulacion.
+
+Es necesario corroborar el origen del
+mensaje con registros MQTT y con la
+captura de Wireshark de Sandra.
+
+Este analisis no modifica ThingsBoard,
+Pinata ni las evidencias originales.
+
+============================================
+FIN DEL INFORME
+============================================
