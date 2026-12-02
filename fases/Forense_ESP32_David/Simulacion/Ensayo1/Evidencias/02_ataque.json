@@ -1,0 +1,11 @@
+﻿{
+    "device_id":  "ESP32-VIRTUAL-01",
+    "origen":  "SIMULACION",
+    "telemetry":  {
+                      "status":  "ONLINE",
+                      "temperature_c":  45,
+                      "sequence":  9001,
+                      "boot_id":  "JESSI-LAB",
+                      "humidity_pct":  10
+                  }
+}

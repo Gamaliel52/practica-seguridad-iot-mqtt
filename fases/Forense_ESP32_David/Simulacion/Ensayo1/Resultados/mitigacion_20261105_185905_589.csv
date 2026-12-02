@@ -1,0 +1,3 @@
+﻿"Cliente","TipoPrueba","Resultado","Detalle"
+"ESP32_OFICIAL","POLITICA_SIMULADA","PERMITIDO","Decision teorica; no se consulto Mosquitto"
+"JESSICA_ANONIMA","POLITICA_SIMULADA","RECHAZADO","Decision teorica; no se consulto Mosquitto"

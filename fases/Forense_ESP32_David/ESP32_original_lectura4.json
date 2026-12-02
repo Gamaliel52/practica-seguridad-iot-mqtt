@@ -1,0 +1,1 @@
+{"device_id":"ESP32-VIRTUAL-01","timestamp":"1793900381653","telemetry":{"device_id":"ESP32-VIRTUAL-01","timestamp_utc":"2026-11-05T17:39:39.988+00:00","sequence":4,"boot_id":22149887,"uptime_s":11.4,"status":"ONLINE","temperature_c":4.5,"humidity_pct":65.56,"host_ethernet_ip":"192.168.56.1"}}

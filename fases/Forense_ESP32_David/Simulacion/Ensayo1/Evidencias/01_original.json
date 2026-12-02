@@ -1,0 +1,11 @@
+﻿{
+    "device_id":  "ESP32-VIRTUAL-01",
+    "origen":  "SIMULACION",
+    "telemetry":  {
+                      "status":  "ONLINE",
+                      "temperature_c":  4.5,
+                      "sequence":  4,
+                      "boot_id":  "22149887",
+                      "humidity_pct":  65.56
+                  }
+}
